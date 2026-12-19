@@ -1,6 +1,6 @@
 # AWS GenAI Service Picker
 
-Setelah kelas Cloud dan Gen AI on AWS di Dicoding selesai, skor 100 tanggal
+Setelah kelas Cloud dan Gen AI on AWS di Dicoding selesai tanggal
 17 Desember 2026, aku mau memastikan materinya nempel. Bagian yang menurutku
 paling sering membingungkan itu memilih layanan: kebutuhan yang mirip bisa
 dikerjakan beberapa layanan AWS, dan salah pilih ujungnya ribet sendiri.
